@@ -1,0 +1,11 @@
+_site/
+vendor/
+.bundle/
+# Local Jekyll and asset-build caches
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.asset-cache/
+.jekyll-assets-cache/
+node_modules/
+.DS_Store

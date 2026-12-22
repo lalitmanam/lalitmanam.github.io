@@ -1,0 +1,41 @@
+---
+layout: academic
+title: Publications
+permalink: /publications/
+author_profile: false
+---
+
+<div class="page-intro">
+  <h1>Publications</h1>
+  <p>My publications are also available on
+    <a href="{{ site.author.googlescholar }}">Google Scholar</a>.
+  </p>
+</div>
+
+{% assign publications_by_year = site.publications
+   | group_by: "year" | sort: "name" | reverse %}
+
+{% for year_group in publications_by_year %}
+
+  <section class="publication-year"
+           aria-labelledby="year-{{ year_group.name }}">
+
+    <h2 id="year-{{ year_group.name }}">
+      {{ year_group.name }}
+    </h2>
+
+    <div class="publication-list">
+
+      {% assign sorted_papers = year_group.items
+         | sort: "date" | reverse %}
+
+      {% for paper in sorted_papers %}
+        {% include academic-publication.html paper=paper
+           show_description=false %}
+      {% endfor %}
+
+    </div>
+
+  </section>
+
+{% endfor %}

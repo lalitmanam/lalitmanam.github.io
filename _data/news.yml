@@ -1,0 +1,28 @@
+- date: Aug 2026
+  text: Our paper <a href="https://ee.iisc.ac.in/cvlab/research/tasensitivity/">Sensitivity Analysis in Translation Averaging</a> was accepted at IEEE TPAMI.
+- date: Feb 2026
+  text: Two papers accepted at CVPR 2026, including <a href="https://merl.com/research/highlights/parallel-rigid-ba">Parallel Rigidity Matters for Bundle Adjustment</a> as a Highlight paper and <a href="https://merl.com/research/highlights/slam-mer">Revisiting Monocular SLAM with Spatio-Temporal Scene Modeling</a>.
+- date: Dec 2025
+  text: Received the <a href="https://cvit.iiit.ac.in/iuprai/dissertation.html">2025 IUPRAI Doctoral Dissertation Award</a>.
+- date: Oct 2025
+  text: Joined Mitsubishi Electric Research Laboratories as a Postdoctoral Researcher.
+- date: Sep 2025
+  text: Our paper <a href="https://ee.iisc.ac.in/cvlab/research/camtripsfm/">Unifying Viewgraph Sparsification and Disambiguation of Repeated Structures in Structure-from-Motion</a> was accepted at IJCV.
+- date: Sep 2025
+  text: Selected to participate in the ICCV 2025 Doctoral Consortium.
+- date: Mar 2025
+  text: Defended my PhD thesis, <em>Global Methods for Camera Motion Estimation</em>.
+- date: Apr 2024
+  text: Presented my recent work at the <a href="https://eecs.iisc.ac.in/EECS2024/">IISc EECS Symposium 2024</a>.
+- date: Feb 2024
+  text: Our paper <a href="https://ee.iisc.ac.in/cvlab/research/camtripsfm/">Leveraging Camera Triplets for Efficient and Accurate Structure-from-Motion</a> was accepted at CVPR 2024.
+- date: Oct 2023
+  text: Our paper <a href="https://ee.iisc.ac.in/cvlab/research/fusedta/">Fusing Directions and Displacements in Translation Averaging</a> was accepted at 3DV 2024.
+- date: Sep 2023
+  text: Our paper <a href="https://ee.iisc.ac.in/cvlab/research/tasensitivity/">Sensitivity in Translation Averaging</a> was accepted at NeurIPS 2023.
+- date: Jul 2023
+  text: Presented a talk on <em>Solving Translation Averaging – Lessons for Engineers</em>, gave a tutorial on <em>3D Volumetric Rendering – Neural Radiance Fields</em>, and participated in a panel discussion at the <a href="https://ee.iisc.ac.in/summerschool2023/">IISc EE Summer School</a>.
+- date: Feb 2023
+  text: Our paper <a href="https://ee.iisc.ac.in/cvlab/research/adanroge/">Adaptive Annealing for Robust Geometric Estimation</a> was accepted at CVPR 2023.
+- date: Jul 2022
+  text: Our paper <a href="https://ee.iisc.ac.in/cvlab/research/creta/">Correspondence Reweighted Translation Averaging</a> was accepted at ECCV 2022.

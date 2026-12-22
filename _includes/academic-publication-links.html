@@ -1,0 +1,34 @@
+{% assign paper = include.paper %}
+<div class="publication-links">
+  {% if paper.paperurl %}<a href="{{ paper.paperurl }}">Paper</a>{% endif %}
+  {% if paper.projectpage %}<a href="{{ paper.projectpage }}">Project Page</a>{% endif %}
+  {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
+  {% if paper.arxiv %}<a href="{{ paper.arxiv }}">arXiv</a>{% endif %}
+  {% if paper.supplement %}<a href="{{ paper.supplement }}">Supplement</a>{% endif %}
+  {% if paper.video %}<a href="{{ paper.video }}">Video</a>{% endif %}
+  {% if paper.bib %}
+  <a href="{{ paper.bib }}">BibTeX</a>
+  {% else %}
+  {% assign default_bibtex_authors = paper.authors | replace: ', ', ' and ' %}
+  <!--{% assign bibtex_url = paper.bibtex_url | default: paper.paperurl %}-->
+  {% assign bibtex_fields = 'volume,number,pages,series,publisher,doi' | split: ',' %}
+  <details class="bibtex">
+    <summary>BibTeX</summary>
+    <div class="bibtex-code">
+      <div class="bibtex-toolbar">
+        <button type="button" class="bibtex-copy" aria-label="Copy BibTeX citation" hidden>Copy</button>
+        <span class="bibtex-status" role="status"></span>
+      </div>
+      <pre>@{{ paper.publication_type | default: 'inproceedings' }}{ {{- paper.bibtex_key | default: paper.publication_key | escape }},
+  title = { {{- paper.bibtex_title | default: paper.title | escape -}} },
+  author = { {{- paper.bibtex_authors | default: default_bibtex_authors | escape -}} },
+  {% if paper.publication_type == 'article' %}journal{% else %}booktitle{% endif %} = { {{- paper.bibtex_venue | default: paper.venue | escape -}} },
+  year = { {{- paper.year -}} }{% for field in bibtex_fields %}{% assign value = paper[field] %}{% if value and value != empty %},
+  {{ field }} = { {{- value | escape -}} }{% endif %}{% endfor %}
+}</pre>
+    </div>
+  </details>
+  {% endif %}
+</div>
+<!--{% if bibtex_url and bibtex_url != empty %},
+url = { {{- bibtex_url | escape -}} }{% endif %}-->

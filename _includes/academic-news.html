@@ -1,0 +1,5 @@
+<dl class="news-list">
+  {% for item in site.data.news limit:include.limit %}
+  <div class="news-item"><dt>{{ item.date }}</dt><dd>{{ item.text }}</dd></div>
+  {% endfor %}
+</dl>

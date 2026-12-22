@@ -1,0 +1,36 @@
+- id: recoverability
+  title: Recoverability and Conditioning
+  image: /images/research/parallel-rigid-ba.png
+  homepage_image_size: "100%"
+  image_alt: Effect of parallel rigidity in reconstructions
+  image_caption: Parallel Rigidity Matters for Bundle Adjustment (CVPR 2026)
+  summary: Camera motions and 3D scene structure may not always be uniquely recovered from the available measurements. Understanding the conditions for unique recovery and the sensitivity of estimates to errors in these measurements is important for obtaining reliable reconstructions.
+  description: The reliability of a 3D reconstruction depends on its underlying geometry and graph structure. Our work on sensitivity analysis identifies and removes combinations of directions that lead to poor conditioning in translation averaging. For bundle adjustment, we use parallel rigidity theory to identify and address scale ambiguities.
+  publications:
+    - tanodesen-tpami-2026
+    - gprba-cvpr-2026
+    - tasensitivity-neurips-2023
+- id: estimation
+  title: Estimation and Optimization
+  image: /images/research/fused-ta.png
+  homepage_image_size: "100%"
+  image_alt: Different cost functions for translation averaging
+  image_caption: Fusing Directions and Displacements in Translation Averaging (3DV 2024)
+  summary: Accurate estimation of camera motions and 3D scene structure requires suitable problem formulations and optimization methods. A key objective is to develop methods that yield reliable estimates in the presence of noise and outliers while keeping the computational cost low.
+  description: The accuracy of geometric estimation depends on the problem formulation and the method used to solve it. Our work on translation averaging explores the refinement of relative translation directions using global estimates and the fusion of direction and displacement-based updates through their uncertainties. Similarly, the proposed adaptive annealing method uses the local convexity of the cost function to guide robust optimization.
+  publications:
+    - fusedta-3dv-2024
+    - adanroge-cvpr-2023
+    - creta-eccv-2022
+- id: large-scale
+  title: Large-Scale 3D Reconstruction
+  image: /images/research/sfm-reconstruction.jpg
+  homepage_image_size: "110%"
+  image_alt: Example SfM reconstruction
+  image_caption: Unifying Viewgraph Sparsification and Disambiguation of Repeated Structures in Structure-from-Motion (IJCV 2026)
+  summary: The relationships between cameras and the scene structure play an important role in large-scale reconstruction problems. The goal is to utilize these properties to develop reliable and efficient reconstruction methods for unordered image collections and video sequences.
+  description: Utilizing the underlying structure of reconstruction problems can reduce computational cost and improve accuracy. For unordered image collections, our work uses relationships between camera triplets to identify redundant and erroneous edges in viewgraphs. For image sequences, our recent work on monocular SLAM utilizes the spatial and temporal structure of the scene for efficient camera localization and 3D reconstruction.
+  publications:
+    - camtripsfmextn-ijcv-2026
+    - slam-mer-cvpr-2026
+    - camtripsfm-cvpr-2024

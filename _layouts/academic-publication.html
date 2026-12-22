@@ -1,0 +1,15 @@
+---
+layout: academic
+---
+<article class="paper-detail">
+  <a class="back-link" href="{{ '/publications/' | relative_url }}">← All publications</a>
+  <h1>{{ page.title }}</h1>
+  <p class="publication-authors">{{ page.authors | escape | replace: 'Lalit Manam', '<strong>Lalit Manam</strong>' }}</p>
+  <p class="publication-venue">{{ page.venue }}, {{ page.year }}{% if page.distinction %} <span class="distinction">{{ page.distinction }}</span>{% endif %}</p>
+  {% include academic-publication-links.html paper=page %}
+  {% if page.thumbnail %}<figure class="paper-figure"><img src="{{ page.thumbnail | relative_url }}" alt="{{ page.title | escape }}"></figure>{% endif %}
+  <div class="abstract">
+    <h2>Abstract</h2>
+    {{ content }}
+  </div>
+</article>

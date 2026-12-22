@@ -1,0 +1,16 @@
+# Authors
+
+Lalit Manam:
+  name        : "Lalit Manam"
+  bio         : ""
+  avatar      : "Lalit_Manam-dp.png"
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:l.manam19954@gmail.com"
+    - label: "Website"
+      icon: "fas fa-fw fa-link"
+      url: "https://lalitmanam.github.io"
+    - label: "Twitter"
+      icon: "fab fa-fw fa-twitter-square"
+      url: "https://twitter.com/lalitmanam"
