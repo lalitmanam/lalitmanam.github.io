@@ -23,3 +23,7 @@ remain available for new content.
 The legacy layouts, includes, Sass, fonts, JavaScript and source generators
 are still in their original locations. Actual publications, research images,
 CV, news, projects, posts and miscellaneous material are not archived.
+
+The original Academic Pages instructions are preserved in
+`academicpages-examples/README.md`. An old commented-out publication draft is
+preserved in `legacy-publication-notes.md`.

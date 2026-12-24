@@ -129,7 +129,6 @@ exclude:
   - talkmap.ipynb
   - run.bat
   - README.md
-  - WEBSITE-REVAMP.md
   - CHANGELOG.md
   - Gemfile.lock
   - "*.sublime-project"

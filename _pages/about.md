@@ -18,8 +18,6 @@ redirect_from:
     <p class="affiliation"><a href="https://merl.com/people/manam">Mitsubishi Electric Research Laboratories (MERL)</a></p>
     <p>My research is in 3D computer vision, with a particular focus on multi-view geometry, structure-from-motion (SfM), and simultaneous localization and mapping (SLAM). I am interested in understanding the geometric properties that govern the recoverability and reliability of 3D reconstruction and leveraging these properties to develop accurate and computationally efficient algorithms.</p>
     <p>I received my PhD in <a href="https://ee.iisc.ac.in/">Electrical Engineering</a> from the <a href="https://iisc.ac.in/">Indian Institute of Science (IISc)</a> in March 2025, under the supervision of <a href="https://ee.iisc.ac.in/~venu/">Prof. Venu Madhav Govindu</a>. My doctoral research was supported by a Prime Minister’s Research Fellowship (PMRF). I received the 2025 IUPRAI Doctoral Dissertation Award for my PhD thesis, <em>Global Methods for Camera Motion Estimation</em>.</p>
-    <!-- <a href="https://www.pmrf.in/">Prime Minister’s Research Fellowship (PMRF)</a> -->
-    <!-- <a class="award-link" href="https://cvit.iiit.ac.in/iuprai/dissertation.html">2025 IUPRAI Doctoral Dissertation Award</a> --> 
     <div class="profile-links">
       <a href="#contact">Email</a>
       <a href="{{ site.author.googlescholar }}">Google Scholar</a>
@@ -56,7 +54,7 @@ redirect_from:
   {% assign selected = site.publications | where: "selected", true | sort: "selected_order" %}
   <div class="publication-list">
     {% for paper in selected %}
-      {% include academic-publication.html paper=paper show_description=true short_venue=true %}
+      {% include academic-publication.html paper=paper short_venue=true %}
     {% endfor %}
   </div>
   <a class="section-link" href="{{ '/publications/' | relative_url }}">View all publications →</a>

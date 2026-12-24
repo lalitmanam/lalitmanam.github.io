@@ -9,15 +9,14 @@
     <h3 class="publication-title"><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h3>
     <p class="publication-authors">{{ paper.authors | escape | replace: 'Lalit Manam', '<strong>Lalit Manam</strong>' }}</p>
     <p class="publication-venue{% if include.short_venue %} publication-venue--short{% endif %}">
-	{% if include.short_venue and paper.venue_short %}
- 		{{ paper.venue_short }} {{ paper.year }}
-	{% else %}
- 		{{ paper.venue }}, {{ paper.year }}
-	{% endif %}
-
-	{% if paper.distinction %}
- 		<span class="distinction">{{ paper.distinction }}</span>
-	{% endif %}
-   </p>
+      {% if include.short_venue and paper.venue_short %}
+        {{ paper.venue_short }} {{ paper.year }}
+      {% else %}
+        {{ paper.venue }}, {{ paper.year }}
+      {% endif %}
+      {% if paper.distinction %}
+        <span class="distinction">{{ paper.distinction }}</span>
+      {% endif %}
+    </p>
   </div>
 </article>

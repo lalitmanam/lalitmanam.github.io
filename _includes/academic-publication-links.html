@@ -10,7 +10,6 @@
   <a href="{{ paper.bib }}">BibTeX</a>
   {% else %}
   {% assign default_bibtex_authors = paper.authors | replace: ', ', ' and ' %}
-  <!--{% assign bibtex_url = paper.bibtex_url | default: paper.paperurl %}-->
   {% assign bibtex_fields = 'volume,number,pages,series,publisher,doi' | split: ',' %}
   <details class="bibtex">
     <summary>BibTeX</summary>
@@ -30,5 +29,3 @@
   </details>
   {% endif %}
 </div>
-<!--{% if bibtex_url and bibtex_url != empty %},
-url = { {{- bibtex_url | escape -}} }{% endif %}-->
